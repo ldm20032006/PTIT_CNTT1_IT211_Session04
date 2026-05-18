@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7bbf6f21-670a-4fb8-9423-862fd6765968" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b2/demo.mv.db" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b2/demo.mv.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b2/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b2/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b3/demo.mv.db" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b3/demo.mv.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b3/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b3/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b4/demo.mv.db" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b4/demo.mv.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b4/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b4/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b5/src/main/java/org/example/b5/controller/BookController.java" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/b5/src/main/java/org/example/b5/controller/BookController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/demo1/demo.mv.db" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/demo1/demo.mv.db" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/demo1/src/main/java/com/example/demo/controller/TaskController.java" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/demo1/src/main/java/com/example/demo/controller/TaskController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/demo1/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04/demo1/src/main/resources/application.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/Windows/Downloads/IT211/Session4" value="3DtzbUKj1J2MwjP1ULLVcuRAnvz" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/PTIT_CNTT1_IT211_Session04" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3DtzbUKj1J2MwjP1ULLVcuRAnvz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="7bbf6f21-670a-4fb8-9423-862fd6765968" name="Changes" comment="" />
+      <created>1779116226859</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779116226859</updated>
+      <workItem from="1779116231066" duration="1179000" />
+      <workItem from="1779117433612" duration="314000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>
